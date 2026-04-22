@@ -1,0 +1,7 @@
+---
+quiz_repo_url: "https://gitlab.com/ftutorials-labs/quiz-ansible.git"
+quiz_app_path: "/opt/quiz-ansible"
+quiz_node_setup_debian_url: "https://deb.nodesource.com/setup_23.x"
+quiz_node_setup_redhat_url: "https://rpm.nodesource.com/setup_23.x"
+quiz_listen_port: 3000
+quiz_app_user: "root"
